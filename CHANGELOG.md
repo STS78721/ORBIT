@@ -1,3 +1,9 @@
+## 0.3.0 — 100% Pure-Rust Pipeline, SM86 Shader Compiler & Native Launcher
+
+- **100% Pure-Rust Toolchain & SM86 Shader Compiler (`st-recomp` + `st-sm86-spirv`):** Replaced the embedded Python toolchain and legacy C#/.NET shader translator with native Rust binaries (`bin/st-recomp.exe` and `bin/ns2_xlate.exe`), removing all Python and `.NET` runtime dependencies while cutting shader compilation time.
+- **Native Rust `OrbitalsLauncher.exe` with 1-Click Auto-Updates:** Replaced the Python launcher with a fast, animated native Rust GUI launcher featuring Orbitals Station twin-ring artwork, Vulkan GPU enumeration, F1 Menu Theme selection (**Orbitals Cyan & Indigo**, **Light (White)**, **Dark (Black)**), watchdog-protected shader pre-warming, and built-in GitHub Releases auto-updating.
+- **Seamless `0.1.x` Upgrade Path:** Existing `0.1.6` installations update smoothly via `SteelTemple-Orbitals-0.3.0-Update.zip` or `Full-Setup-Wizard.exe`, automatically syncing the Pure-Rust `ns2_xlate` shader compiler, cleaning legacy `python/` directories and stale pipeline caches, preserving saves/`orbitals.ini`/dumps, and offering 1-click **Update & Relink v0.3.0**.
+
 ## 0.1.1
 
 - Fixed `ModuleNotFoundError: No module named 'hostmem'` (and `check_content`) when running `recomp/gen.py` or `tools/build_game.py` from the packaged release (#1).
